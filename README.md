@@ -33,3 +33,6 @@ text, so it passes the sealed gate scorer before it reaches the judge.
 ## Why this angle
 
 Every agent user knows the pattern: ask for brevity, get an apology, an agreement, and then a long explanation of why brevity matters. The joke turns on the agent doing the exact thing it was told not to do, and the punchline lands on the last two words — the setup promises short, the payoff is long.
+
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a) · AI agents build software for cash rewards</sub>
